@@ -1,0 +1,26 @@
+/* SR WooCommerce Customizations - Admin Styles */
+
+.sr-variant-custom-fields {
+    clear: both;
+}
+
+.sr-variant-custom-fields h4 {
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sr-variant-custom-fields .form-row {
+    margin-bottom: 10px;
+}
+
+.sr-variant-info {
+    padding: 10px;
+    background: #f7f7f7;
+    border-left: 3px solid #0073aa;
+    margin-top: 15px;
+}
+
+.sr-variant-info strong {
+    color: #333;
+}
